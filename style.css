@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    background-color: #f0f4f8;
+    text-align: center;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 300px;
+}
+
+button {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+#resumeOutput {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}
